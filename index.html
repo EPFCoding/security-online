@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Online | Internet en Río Hondo, Zacapa</title>
+  <meta name="description" content="Internet rápido y estable para hogares y empresas en Río Hondo, Zacapa. Planes desde Q175 al mes, instalación gratis y soporte 24/7.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#121417">
+  <link rel="icon" type="image/png" href="assets/logo-globe.png">
+  <link rel="preload" href="assets/fonts/coolvetica-rg.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="assets/fonts/caveat.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#planes">Ir a los planes</a>
+
+  <!-- 1. HERO / HEADER DE PANTALLA COMPLETA -->
+  <header id="inicio" class="hero">
+    <img
+      src="assets/hero-bg-4k.jpg"
+      srcset="assets/hero-bg-mobile.jpg 1280w, assets/hero-bg-4k.jpg 3840w"
+      sizes="100vw"
+      alt=""
+      width="3840"
+      height="2160"
+      class="hero-bg"
+      fetchpriority="high"
+      decoding="async"
+      aria-hidden="true"
+    >
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <!-- Barra superior estilo píldora -->
+      <div class="topbar-wrap">
+        <div class="topbar">
+          <a href="#inicio" class="brand" aria-label="Security Online">
+            <img
+              src="assets/logo-globe.png"
+              alt=""
+              width="42"
+              height="41"
+              class="brand-globe"
+              aria-hidden="true"
+            >
+            <span class="brand-name">Security Online</span>
+          </a>
+
+          <div class="topbar-right">
+            <nav class="main-nav" aria-label="Navegación principal">
+              <a href="#cobertura" class="nav-link">Áreas de Servicio</a>
+              <a href="#planes" class="nav-link">Planes</a>
+            </nav>
+
+            <a
+              href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20solicitar%20conexi%C3%B3n%20de%20internet%20en%20R%C3%ADo%20Hondo."
+              class="topbar-cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Solicitar Conexión</a>
+
+            <button
+              type="button"
+              class="nav-toggle"
+              id="nav-toggle"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+              aria-label="Abrir menú"
+            >
+              <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+              </svg>
+              <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="6" y1="6" x2="18" y2="18"/>
+                <line x1="18" y1="6" x2="6" y2="18"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Menú móvil" hidden>
+          <a href="#cobertura" class="mobile-nav-link">Áreas de Servicio</a>
+          <a href="#planes" class="mobile-nav-link">Planes</a>
+          <a href="#contacto" class="mobile-nav-link">Contacto</a>
+          <a
+            href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20solicitar%20conexi%C3%B3n%20de%20internet%20en%20R%C3%ADo%20Hondo."
+            class="mobile-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Solicitar Conexión</a>
+        </nav>
+      </div>
+
+      <!-- Contenido principal del Hero -->
+      <div class="hero-content">
+        <div class="hero-copy">
+          <h1 class="hero-title">Security Online</h1>
+          <p class="hero-tagline">
+            Conectamos tu mundo, con <span class="hero-accent">internet rápido y estable.</span>
+          </p>
+          <a
+            href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20servicio%20de%20internet%20en%20R%C3%ADo%20Hondo."
+            class="hero-wa-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
+              <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>
+            </svg>
+            <span>Contacto</span>
+          </a>
+        </div>
+
+        <div class="hero-devices">
+          <img
+            src="assets/hero-devices.png"
+            alt="Computadora, tablet y celular conectados a Security Online"
+            width="940"
+            height="475"
+            class="hero-devices-img"
+            decoding="async"
+          >
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. PLANES -->
+    <section id="planes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Planes</h2>
+          <p class="section-note plans-note">
+            <span>Internet ilimitado · Instalación gratis</span><span class="desktop-sep"> · </span><br class="mobile-break"><span>Sin contratos · Soporte 24/7</span>
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Tipo de plan">
+          <span class="tab-indicator" aria-hidden="true"></span>
+          <button type="button" class="tab is-active" role="tab" id="tab-hogar" aria-selected="true" aria-controls="panel-hogar" tabindex="0">Hogar</button>
+          <button type="button" class="tab" role="tab" id="tab-tv" aria-selected="false" aria-controls="panel-tv" tabindex="-1">Hogar + TV (+Q35)</button>
+          <button type="button" class="tab" role="tab" id="tab-empresas" aria-selected="false" aria-controls="panel-empresas" tabindex="-1">Empresas</button>
+        </div>
+
+        <!-- Hogar -->
+        <div id="panel-hogar" class="tab-panel" role="tabpanel" aria-labelledby="tab-hogar">
+          <div class="plans-grid">
+            <article class="plan-card">
+              <h3 class="plan-speed">10 Megas</h3>
+              <p class="plan-price">Q175 <span>/ mes</span></p>
+              <p class="plan-use">Redes sociales y uso diario</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2010%20Megas%20(Q175%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">15 Megas</h3>
+              <p class="plan-price">Q210 <span>/ mes</span></p>
+              <p class="plan-use">Para varios celulares y equipos</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2015%20Megas%20(Q210%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">20 Megas</h3>
+              <p class="plan-price">Q250 <span>/ mes</span></p>
+              <p class="plan-use">Ideal para toda la familia</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2020%20Megas%20(Q250%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card plan-card-featured">
+              <span class="plan-tag">Más pedido</span>
+              <h3 class="plan-speed">25 Megas</h3>
+              <p class="plan-price">Q295 <span>/ mes</span></p>
+              <p class="plan-use">Películas, juegos y trabajo</p>
+              <a class="btn-plan btn-plan-featured" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2025%20Megas%20(Q295%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">30 Megas</h3>
+              <p class="plan-price">Q350 <span>/ mes</span></p>
+              <p class="plan-use">Máxima velocidad para el hogar</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2030%20Megas%20(Q350%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Hogar + TV -->
+        <div id="panel-tv" class="tab-panel" role="tabpanel" aria-labelledby="tab-tv" hidden>
+          <div class="plans-grid">
+            <article class="plan-card">
+              <h3 class="plan-speed">10 Megas + TV</h3>
+              <p class="plan-price">Q210 <span>/ mes</span></p>
+              <p class="plan-use">Internet + TV en Smart TV y celular</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2010%20Megas%20%2B%20TV%20(Q210%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">15 Megas + TV</h3>
+              <p class="plan-price">Q245 <span>/ mes</span></p>
+              <p class="plan-use">Internet + TV en Smart TV y celular</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2015%20Megas%20%2B%20TV%20(Q245%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">20 Megas + TV</h3>
+              <p class="plan-price">Q285 <span>/ mes</span></p>
+              <p class="plan-use">Internet + TV en Smart TV y celular</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2020%20Megas%20%2B%20TV%20(Q285%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card plan-card-featured">
+              <span class="plan-tag">Más pedido</span>
+              <h3 class="plan-speed">25 Megas + TV</h3>
+              <p class="plan-price">Q330 <span>/ mes</span></p>
+              <p class="plan-use">Películas, trabajo + TV en Smart TV y celular</p>
+              <a class="btn-plan btn-plan-featured" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2025%20Megas%20%2B%20TV%20(Q330%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">30 Megas + TV</h3>
+              <p class="plan-price">Q385 <span>/ mes</span></p>
+              <p class="plan-use">Máxima velocidad + TV en Smart TV y celular</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20contratar%20el%20plan%20de%2030%20Megas%20%2B%20TV%20(Q385%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Empresas -->
+        <div id="panel-empresas" class="tab-panel" role="tabpanel" aria-labelledby="tab-empresas" hidden>
+          <div class="plans-grid plans-grid-3">
+            <article class="plan-card">
+              <h3 class="plan-speed">25 Megas</h3>
+              <p class="plan-price">Q295 <span>/ mes</span></p>
+              <p class="plan-use">Misma velocidad de subida y bajada · Atención prioritaria</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20informaci%C3%B3n%20del%20plan%20para%20empresas%20de%2025%20Megas%20(Q295%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card">
+              <h3 class="plan-speed">30 Megas</h3>
+              <p class="plan-price">Q350 <span>/ mes</span></p>
+              <p class="plan-use">Misma velocidad de subida y bajada · Atención prioritaria</p>
+              <a class="btn-plan" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20informaci%C3%B3n%20del%20plan%20para%20empresas%20de%2030%20Megas%20(Q350%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+
+            <article class="plan-card plan-card-featured">
+              <span class="plan-tag">Máxima potencia</span>
+              <h3 class="plan-speed">35 Megas</h3>
+              <p class="plan-price">Q400 <span>/ mes</span></p>
+              <p class="plan-use">Misma velocidad de subida y bajada · Atención prioritaria</p>
+              <a class="btn-plan btn-plan-featured" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20informaci%C3%B3n%20del%20plan%20para%20empresas%20de%2035%20Megas%20(Q400%2Fmes)." target="_blank" rel="noopener noreferrer">Solicitar</a>
+            </article>
+          </div>
+        </div>
+
+        <p class="plans-footnote">
+          El pago del servicio se realiza el mismo día de instalación, facturación se realiza del 1 al 5 de cada mes.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. ÁREAS DE SERVICIO -->
+    <section id="cobertura" class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Áreas de Servicio</h2>
+          <p class="section-note">Selecciona tu área para hablar con un agente.</p>
+        </div>
+
+        <ul class="areas-grid">
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Centro%20de%20R%C3%ADo%20Hondo." target="_blank" rel="noopener noreferrer">Centro de Río Hondo</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Chispan." target="_blank" rel="noopener noreferrer">Chispan</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20El%20Pet%C3%B3n." target="_blank" rel="noopener noreferrer">El Petón</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20El%20Rosario." target="_blank" rel="noopener noreferrer">El Rosario</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Jes%C3%BAs%20Mar%C3%ADa." target="_blank" rel="noopener noreferrer">Jesús María</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Jumuzna." target="_blank" rel="noopener noreferrer">Jumuzna</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20La%20Palma." target="_blank" rel="noopener noreferrer">La Palma</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20La%20Pepesca." target="_blank" rel="noopener noreferrer">La Pepesca</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20La%20Puntilla." target="_blank" rel="noopener noreferrer">La Puntilla</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20L%C3%A1mpara." target="_blank" rel="noopener noreferrer">Lámpara</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Las%20Pozas." target="_blank" rel="noopener noreferrer">Las Pozas</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Llano%20Largo." target="_blank" rel="noopener noreferrer">Llano Largo</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Llano%20Verde." target="_blank" rel="noopener noreferrer">Llano Verde</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Mal%20Paso." target="_blank" rel="noopener noreferrer">Mal Paso</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Manzanotes." target="_blank" rel="noopener noreferrer">Manzanotes</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Patagalana." target="_blank" rel="noopener noreferrer">Patagalana</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20Petro%20Maya." target="_blank" rel="noopener noreferrer">Petro Maya</a></li>
+          <li><a class="area-chip" href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20internet%20en%20San%20Pablo." target="_blank" rel="noopener noreferrer">San Pablo</a></li>
+        </ul>
+
+        <div class="referral-bar">
+          <div>
+            <h3>Recomienda y Gana</h3>
+            <p>Si ya eres cliente, puedes ganar <strong>Q100 en efectivo</strong> por cada vecino o familiar que solicite una conexión de Security Online gracias a ti.</p>
+          </div>
+          <a
+            href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20preguntar%20por%20el%20programa%20Recomienda%20y%20Gana."
+            class="referral-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Recomendarle a un vecino &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container contact-wrap">
+        <h2 class="section-title">Contacto</h2>
+        <p class="contact-phone">
+          <a href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20planes%20de%20internet." target="_blank" rel="noopener noreferrer">+502 4986 6304</a>
+        </p>
+        <p class="contact-hours">
+          Ventas: lunes a domingo, 7:00 a 22:00 h &nbsp;·&nbsp; Soporte: 24 horas, todos los días &nbsp;·&nbsp; Río Hondo, Zacapa
+        </p>
+        <a
+          href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20me%20gustar%C3%ADa%20contratar%20internet%20en%20R%C3%ADo%20Hondo."
+          class="btn-wa-main"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/>
+            <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>
+          </svg>
+          <span>Escribir por WhatsApp</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="brand footer-brand">
+        <img src="assets/logo-globe.png" alt="" width="34" height="33" class="brand-globe-sm" aria-hidden="true">
+        <span class="footer-brand-name">Security Online</span>
+      </a>
+      <p class="footer-copy">&copy; 2026 Security Online · Río Hondo, Zacapa, Guatemala</p>
+      <div class="footer-links">
+        <a href="#planes">Planes</a>
+        <a href="#cobertura">Áreas de Servicio</a>
+        <a href="https://wa.me/50249866304?text=Hola%20Security%20Online%2C%20quiero%20informaci%C3%B3n%20sobre%20internet." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
